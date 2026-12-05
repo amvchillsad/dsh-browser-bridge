@@ -1,4 +1,4 @@
-# dsh-browser-bridge
+# DSH Браузер Линк
 
 [English](README.en.md) | **Русский**
 
