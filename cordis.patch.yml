@@ -1,0 +1,14 @@
+# Формы слоя: реестр провайдеров browser-use и провайдер на Playwright MCP.
+#
+# Ряд `browser-use` регистрирует службу ctx.browserUse без настройки.
+# Ряд `browser-playwright` поднимает MCP-сервер @playwright/mcp на каждую
+# живую сессию. Режим attach: сессия подключается к уже запущенному браузеру,
+
+- insert:
+    - id: browser-use
+      name: '@deepseek-ai/dsh-browser-use'
+    - id: browser-playwright
+      name: '@deepseek-ai/dsh-experimental-browser-use-playwright-mcp'
+      config:
+        mode: attach
+        endpoint: 'http://127.0.0.1:9222'

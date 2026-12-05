@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Browser bridge",
+    "description": "Gives the agent a real browser. One Session attaches to an already running Chromium browser, such as Opera GX, Microsoft Edge or Google Chrome, over the DevTools protocol and gets page navigation, clicking, typing, page snapshots and script evaluation tools. Start the browser with --remote-debugging-port=9222 and a dedicated --user-data-dir, sign in where you need to, keep the window open, then open a new Session. The attachment is exclusive: one live Session holds the browser and other Sessions get no browser tools until it finishes. The debug endpoint is fixed in the plugin configuration; change it there if the port differs."
+  }
+}
